@@ -3,3 +3,4 @@
   sugang_form.html
   sugang_list.html
   sugang_views.py
+studyroom/urls.py
