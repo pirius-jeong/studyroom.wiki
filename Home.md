@@ -4,3 +4,4 @@
   sugang_list.html
   sugang_views.py
 studyroom/urls.py
+base_views.py
